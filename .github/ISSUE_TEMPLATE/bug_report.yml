@@ -9,8 +9,8 @@ body:
     id: version
     attributes:
       label: App version
-      description: Shown in the About dialog.
-      placeholder: "0.3.2"
+      description: Shown in Settings, under About.
+      placeholder: "0.6.1"
     validations:
       required: true
   - type: dropdown

@@ -10,5 +10,5 @@ You will get a reply within a few days. Please include steps to reproduce and th
 
 ## Scope notes
 
-- Overcaption processes files locally. There is no server-side account system or user data store: nothing to breach beyond the machine it runs on.
+- Overcaption processes files locally, and there are no user accounts. The only personal data we keep is the purchase record of Pro customers. The optional cloud features send audio or subtitle text through our server, which does not store it.
 - The auto-updater fetches signed builds over HTTPS; both the macOS and Windows builds are code-signed. Reports about the update path are especially welcome.
